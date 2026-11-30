@@ -1,4 +1,5 @@
-import React from "react";
+import React, { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 import banner from "./maskexp/banner.png";
 import method from "./maskexp/method.png";
 import raw from "./maskexp/raw.png";
@@ -179,6 +180,17 @@ const demo4: DemoProps[] = [
 ];
 
 export default function MaskExp() {
+  const location = useLocation();
+
+  useEffect(() => {
+    const section = new URLSearchParams(location.search).get("section");
+
+    if (!section) return;
+
+    const target = document.getElementById(section);
+    target?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [location.search]);
+
   return (
     <div className="min-h-screen bg-white">
       <main className="container mx-auto px-4 py-8">
@@ -379,7 +391,7 @@ export default function MaskExp() {
               through multi-trial prediction with overlapping chunks.
             </p>
           </section>
-          <section>
+          <section id="results" className="scroll-mt-8">
             <h3 className="text-2lg font-bold mb-4">
               Hinted Reconstruction: Rachnmaninoff - Variations on a Theme of
               Chopin - Theme
