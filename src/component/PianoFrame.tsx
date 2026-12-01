@@ -11,6 +11,7 @@ interface PianoCurveProps {
   id?: string;
   disableSection?: boolean;
   disablePiano?: boolean;
+  hideOutline?: boolean;
   sectionVisibleThres?: number;
 }
 
@@ -55,6 +56,7 @@ const PianoFrame: React.FC<PianoCurveProps> = ({
   title,
   id,
   disablePiano = false,
+  hideOutline = false,
 }) => {
   const bodyRef = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState<FrameSize>(EMPTY_SIZE);
@@ -87,7 +89,7 @@ const PianoFrame: React.FC<PianoCurveProps> = ({
   return (
     <section className="piano-frame" id={id}>
       <div className="piano-frame__body" ref={bodyRef}>
-        <div className="piano-frame__outline-layer" aria-hidden="true">
+        {!hideOutline ? <div className="piano-frame__outline-layer" aria-hidden="true">
           <svg
             className="piano-frame__outline"
             viewBox={`0 0 ${size.width} ${size.height}`}
@@ -128,7 +130,7 @@ const PianoFrame: React.FC<PianoCurveProps> = ({
               filter={`url(#${gradientId}-glow)`}
             />
           </svg>
-        </div>
+        </div> : null}
 
         <div className="piano-frame__inner">
           {title ? (
@@ -144,7 +146,7 @@ const PianoFrame: React.FC<PianoCurveProps> = ({
 
       {!disablePiano ? (
         <div className="piano-frame__piano">
-          <p>Play with your mouse, touch, or computer keyboard.</p>
+          {/* <p>Play with your mouse, touch, or computer keyboard.</p> */}
           <PianoHolder />
         </div>
       ) : null}

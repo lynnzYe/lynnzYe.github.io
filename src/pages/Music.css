@@ -195,6 +195,7 @@
 
   .filter-bar {
     gap: 0.25rem;
+    justify-content: center;
   }
 
   .filter-item {

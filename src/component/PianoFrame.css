@@ -119,11 +119,7 @@
   }
 
   .piano-frame__outline-layer {
-    opacity: 0.7;
-  }
-
-  .piano-frame__line {
-    stroke-width: 3.5;
+    display: none;
   }
 }
 

@@ -21,6 +21,7 @@ import rest from "../assets/particles/rest.png";
 import flat from "../assets/particles/flat.png";
 import sharp from "../assets/particles/sharp.png";
 import { KeyPreset } from "./tmp/reactpiano_fix";
+import { playRandomNote } from "./tones/Play";
 const musicalNoteImages = [eth, sharp, qt, flat, rest, sxth];
 
 const ParticleBackground = () => {
@@ -154,7 +155,7 @@ const ParticleBackground = () => {
           inside: true,
           position: {
             x: Math.random() * container.canvas.size.width,
-            y: canvasHeight * 1.05,
+            y: Math.max(0, canvasHeight - 72),
           },
         };
         containerRef.current.particles.push(
@@ -174,6 +175,18 @@ const ParticleBackground = () => {
       window.removeEventListener("keydown", handleKeyPress);
       window.removeEventListener("keyup", handleKeyUp);
     };
+  }, []);
+
+  useEffect(() => {
+    const handlePointerDown = (event: PointerEvent) => {
+      const target = event.target;
+      if (target instanceof Element && target.closest(".sidebar, .piano-frame__piano")) {
+        return;
+      }
+      void playRandomNote();
+    };
+    window.addEventListener("pointerdown", handlePointerDown, { passive: true });
+    return () => window.removeEventListener("pointerdown", handlePointerDown);
   }, []);
 
   return (

@@ -3,12 +3,14 @@ import React from 'react';
 interface SocialLinksProps {
   twitterUrl: string;
   githubUrl: string;
+  scholarUrl: string;
   emailAddress: string;
 }
 
 const SocialLinks: React.FC<SocialLinksProps> = ({ 
   twitterUrl, 
   githubUrl, 
+  scholarUrl,
   emailAddress 
 }) => {
   return (
@@ -30,6 +32,15 @@ const SocialLinks: React.FC<SocialLinksProps> = ({
         >
           <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H1.474l8.6-9.83L0 1.154h7.594l5.243 6.932L18.901 1.153zm-1.473 19.347h2.034L5.657 3.227H3.474L17.428 20.5z"/>
         </svg>
+      </a>
+      <a
+        href={scholarUrl}
+        target="_blank"
+        rel="noopener"
+        className="relative z-10 text-sky-700 hover:text-sky-800 transition-colors transform hover:scale-110 active:scale-95"
+        aria-label="google-scholar"
+      >
+        <i className="ai ai-google-scholar big-icon" aria-hidden="true" />
       </a>
       <a 
         href={githubUrl} 

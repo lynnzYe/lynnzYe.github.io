@@ -1,0 +1,116 @@
+.publication-list {
+  display: grid;
+  gap: clamp(1rem, 2vw, 1.5rem);
+  width: min(calc(100% - clamp(12rem, 17vw, 16rem)), 68rem);
+  padding-bottom: 2rem;
+}
+
+@media (max-width: 1000px) {
+  .publication-list {
+    width: 100%;
+  }
+}
+
+.publication-card {
+  display: grid;
+  grid-template-columns: clamp(8rem, 16vw, 13rem) minmax(0, 1fr);
+  gap: clamp(1rem, 2.6vw, 2.25rem);
+  align-items: center;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border: 1px solid rgba(30, 30, 30, 0.15);
+  border-radius: 0.7rem;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 0.35rem 1.2rem rgba(20, 20, 20, 0.06);
+  backdrop-filter: blur(8px);
+}
+
+.publication-card > img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 0.45rem;
+  object-fit: cover;
+  object-position: center;
+  background: #f3f3f3;
+}
+
+.publication-card__details {
+  min-width: 0;
+}
+
+.publication-card h2 {
+  margin: 0;
+  color: #171717;
+  font-size: clamp(1.05rem, 1.55vw, 1.45rem);
+  font-weight: 700;
+  line-height: 1.28;
+}
+
+@media (min-width: 1000px) {
+  .publication-card h2 {
+    font-size: clamp(1rem, 1.15vw, 1.15rem);
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+
+.publication-card p {
+  margin: 0.45rem 0 0;
+  line-height: 1.5;
+}
+
+.publication-card__authors {
+  color: #333;
+  font-size: 0.98rem;
+}
+
+.publication-card__venue {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.publication-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.9rem;
+}
+
+.publication-card__links a {
+  padding: 0.42rem 0.78rem;
+  border: 1px solid rgba(36, 135, 83, 0.4);
+  border-radius: 999px;
+  color: #1d6f45;
+  font-size: 0.82rem;
+  font-weight: 650;
+  letter-spacing: 0.035em;
+  text-decoration: none;
+  transition: background 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.publication-card__links a:hover,
+.publication-card__links a:focus-visible {
+  color: #fff;
+  background: #248753;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 640px) {
+  .publication-card {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .publication-card h2 {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 430px) {
+  .publication-card {
+    grid-template-columns: 1fr;
+  }
+
+  .publication-card > img {
+    width: 8rem;
+  }
+}
