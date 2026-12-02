@@ -71,7 +71,7 @@ export default function StyleGenie() {
                 }}
               >
                 <iframe
-                  src="https://www.youtube.com/embed/kbVaQA0yi4Y"
+                  src="https://www.youtube.com/embed/uB3moB5jka4"
                   title="YouTube video player"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen

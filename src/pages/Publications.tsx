@@ -37,6 +37,7 @@ const publications: Publication[] = [
     imageAlt: "Music score engraving visualization",
     links: [
       { label: "Paper", href: "https://openreview.net/forum?id=O9ZOnF0ABH" },
+      { label: "Code", href: "https://github.com/lynnzye/MusicQuill" },
       { label: "Demo", href: "https://gclef-cmu.org/musicquill/" },
     ],
   },
@@ -48,8 +49,8 @@ const publications: Publication[] = [
     imageAlt: "Masked Expressiveness model visualization",
     links: [
       { label: "Paper", href: "https://drpress.org/ojs/index.php/HSET/article/view/28800" },
-      { label: "Demo", href: "#/proj/maskexp" },
       { label: "Code", href: "https://github.com/lynnzYe/MaskedExpressiveness" },
+      { label: "Demo", href: "#/proj/maskexp" },
     ],
   },
 ];
