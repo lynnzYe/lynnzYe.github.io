@@ -45,19 +45,19 @@ export default function StyleGenie() {
               Perform any piece you'd like using style-conditioned piano genie!
             </h2>
             <p className="text-gray-600">
-              Based on the awesome{" "}
+              Inspired by the awesome{" "}
               <a href="https://magenta.withgoogle.com/pianogenie">
                 {" "}
                 Piano Genie{" "}
               </a>
-              and under the guidance of its creator (I was lucky enough), I
-              built a web app which allows you to perform any musical score.
-              Sounds impossible? Well yeah... the model isn't always spitting
-              out the correct pitch, but to some extent yes!
+              and under the guidance of its creator, I built a web app that
+              allows you to perform any musical score by tapping its approximate
+              rhythm on eight buttons. Sounds impossible? Well, the model
+              doesn't always predict the correct pitches, but it works
+              surprisingly well!
               <br />
               <br />
-              Check out the demo video below and take a guess which pieces I was
-              performing!
+              Check out the demo video below for more explanations and demos!
               <br />
               <br />
             </p>

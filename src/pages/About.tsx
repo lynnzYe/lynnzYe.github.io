@@ -21,7 +21,7 @@ const About = () => {
             As a music enthusiast, I am fascinated by how music helps us
             communicate our emotions and connect with others. My goal is to
             contribute to the development of AI companions that help minimize
-            the barriers to self-expression.
+            the barriers to musical expression and communication.
           </p>
         </div>
       </div>
